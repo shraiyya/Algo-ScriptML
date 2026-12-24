@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [Algo-Phantoms/Algo-ScriptML](https://github.com/Algo-Phantoms/Algo-ScriptML). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # Algo-ScriptML
 
 <img src="https://i.ibb.co/r7xBVvT/script.png" alt="script.png" />
